@@ -2,9 +2,11 @@
 
 GTA VI single-player mod (VISE plugin), for game v1.0.2.1.
 
-![Lucia swimming, makeup intact](screenshots/makeup-swimming.jpg)
+![Persistent Makeup](screenshots/cover.png)
 
 **Download:** see [Releases](../../releases) (`Persistent-Makeup-1.0.0.zip`, with checksums).
+
+![Lucia swimming, makeup intact](screenshots/makeup-swimming.jpg)
 
 Swimming, sweat and fights wear Lucia's makeup down, and washing or sleeping takes
 it off. With this mod it stays, always fresh:
