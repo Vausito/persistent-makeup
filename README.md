@@ -33,12 +33,13 @@ this download contains no game files, code or assets.
 
 ## Requirements
 
-  * GTA VI v1.0.2.1, played on PC with a runner that loads VISE.
-  * VISE with its ViceHook.dll (it is in the VISE package). Tested with VISE 0.9.0.
-    The Luau runtime is not needed.
+  * GTA VI v1.0.2.1, played on PC with a runner that loads VISE or Kerosene.
+  * VISE with its ViceHook.dll (it is in the VISE package). Tested with VISE 0.9.0 and
+    0.9.7. The Luau runtime is not needed.
+  * No VISE? It also works with just Kerosene (a player tried it), see Install.
   * Your own copy of the game.
 
-Tested in game on LMB. Not tested on VODKA or others yet: feedback welcome.
+Tested in game on LMB and VODKA with VISE. Not tested on others yet: feedback welcome.
 
 ## Install
 
@@ -58,6 +59,9 @@ By hand:
 2. Find your VISE folder: the one that contains vise_core.dll and plugins\
    (LMB: the bin folder; VODKA: the vodka.exe folder).
 3. Copy the "plugins" folder from this zip into it, so you get `plugins\persistent_makeup.asi`.
+
+With Kerosene and no VISE: skip Install.cmd and put persistent_makeup.asi in the same
+folder as Kerosene.asi.
 
 ## Uninstall
 
